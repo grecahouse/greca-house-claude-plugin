@@ -110,3 +110,5 @@ nothing else is installed.
   marketplace, type `/marketplace` and install `greca-house`.
 
 Support: https://grecahouse.com/en/contact
+
+Built by [Mark Gladkov](https://www.linkedin.com/in/markgladkov) at Greca House.
